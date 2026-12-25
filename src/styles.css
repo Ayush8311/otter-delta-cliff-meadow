@@ -19,6 +19,21 @@
   --text-poster--letter-spacing: -0.03em;
   --tracking-brand: 0.18em;
   --spacing-reel: 13.5rem;
+  --color-linen: #f4efe6;
+  --color-soot: #1c1b19;
+  --color-moss: #2f4a3c;
+  --color-mist: #e4dccf;
+  --color-stone: #6d675e;
+  --font-news: "Newsreader", Georgia, serif;
+  --font-fig: "Figtree", system-ui, sans-serif;
+  --color-shop-paper: #fff7ee;
+  --color-shop-ink: #16161f;
+  --color-cobalt: #2a4bdb;
+  --color-tomato: #e23b32;
+  --color-leaf: #178a5a;
+  --color-sun: #f0b429;
+  --font-syne: "Syne", system-ui, sans-serif;
+  --font-manrope: "Manrope", system-ui, sans-serif;
 }
 
 @layer base {
@@ -851,3 +866,209 @@ html.has-lens textarea,
 html.has-lens select {
   cursor: text;
 }
+
+html[data-site="linden"] {
+  color-scheme: light;
+  background: var(--color-linen);
+}
+
+html[data-site="linden"] body {
+  background: var(--color-linen);
+  color: var(--color-soot);
+  font-family: var(--font-fig);
+}
+
+html[data-site="dayglow"] {
+  color-scheme: light;
+  background: var(--color-shop-paper);
+}
+
+html[data-site="dayglow"] body {
+  background: var(--color-shop-paper);
+  color: var(--color-shop-ink);
+  font-family: var(--font-manrope);
+}
+
+.linden {
+  background: var(--color-linen);
+  color: var(--color-soot);
+  font-family: var(--font-fig);
+}
+
+.dayglow {
+  background: var(--color-shop-paper);
+  color: var(--color-shop-ink);
+  font-family: var(--font-manrope);
+}
+
+.linden-link,
+.linden-solid,
+.linden-chip,
+.shop-link,
+.shop-chip,
+.shop-add,
+.shop-step,
+.sample-link {
+  min-height: 2.75rem;
+}
+
+.linden-link,
+.linden-solid,
+.linden-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 0.9rem;
+  font-family: var(--font-fig);
+  font-size: 0.95rem;
+}
+
+.linden-link {
+  color: var(--color-soot);
+  text-decoration: underline;
+  text-underline-offset: 0.25rem;
+}
+
+.linden-solid {
+  background: var(--color-soot);
+  color: var(--color-linen);
+}
+
+.linden-solid:active {
+  scale: 0.96;
+}
+
+.linden-chip {
+  border: 1px solid var(--color-mist);
+  background: transparent;
+  color: var(--color-stone);
+}
+
+.linden-chip[aria-pressed="true"] {
+  border-color: var(--color-soot);
+  background: var(--color-soot);
+  color: var(--color-linen);
+}
+
+.linden-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.linden-field span {
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-stone);
+}
+
+.linden-field input,
+.linden-field textarea,
+.linden-field select {
+  min-height: 2.75rem;
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid var(--color-mist);
+  background: transparent;
+  color: var(--color-soot);
+  font: inherit;
+  padding: 0.35rem 0;
+}
+
+.linden-field textarea {
+  min-height: 5.5rem;
+  resize: vertical;
+}
+
+.linden-field em {
+  font-style: normal;
+  font-size: 0.875rem;
+  color: var(--color-moss);
+}
+
+.shop-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 0.75rem;
+  font-family: var(--font-syne);
+  font-weight: 700;
+  color: var(--color-shop-ink);
+}
+
+.shop-chip {
+  min-height: 2.75rem;
+  border: 2px solid var(--color-shop-ink);
+  background: transparent;
+  padding: 0 0.85rem;
+  font-family: var(--font-syne);
+  font-weight: 700;
+  color: var(--color-shop-ink);
+}
+
+.shop-chip[aria-pressed="true"] {
+  background: var(--color-shop-ink);
+  color: var(--color-shop-paper);
+}
+
+.shop-add,
+.shop-step {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  min-width: 2.75rem;
+  padding: 0 0.9rem;
+  border: 2px solid var(--color-shop-ink);
+  font-family: var(--font-syne);
+  font-weight: 800;
+}
+
+.shop-add:active:not(:disabled),
+.shop-step:active {
+  scale: 0.96;
+}
+
+.shop-add:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.sample-bar {
+  position: fixed;
+  z-index: 65;
+  bottom: 0.75rem;
+  left: 50%;
+  display: flex;
+  max-width: calc(100% - 1rem);
+  translate: -50% 0;
+  align-items: center;
+  gap: 0.15rem;
+  border-radius: 999px;
+  background: var(--color-shop-ink);
+  color: var(--color-shop-paper);
+  padding: 0.2rem 0.35rem 0.2rem 0.85rem;
+}
+
+.sample-kicker {
+  margin-right: 0.25rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-sun);
+}
+
+.sample-link {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 0 0.75rem;
+  color: var(--color-shop-paper);
+  font-size: 0.9rem;
+}
+
+.sample-link[aria-current="page"] {
+  background: var(--color-shop-paper);
+  color: var(--color-shop-ink);
+}
+

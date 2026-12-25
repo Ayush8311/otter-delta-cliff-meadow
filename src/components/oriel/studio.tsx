@@ -1,4 +1,5 @@
 import { useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type FormEvent } from "react";
+import { SampleBar } from "@/components/folio/switcher";
 import { ArrowUpRight, ChevronLeft, ChevronRight, X } from "lucide-react";
 import { z } from "zod";
 import {
@@ -525,7 +526,7 @@ function Sittings({ onRequest }: { onRequest: (id: SittingId) => void }) {
           Sittings, priced like a day in the room.
         </h2>
         <p className="mt-4 max-w-xl text-muted">
-          Travel outside London is added plainly. Prints are optional, never bundled to make a number
+          Travel outside Mumbai is added plainly. Prints are optional, never bundled to make a number
           look larger.
         </p>
         <div className="mt-10 border-b border-line">
@@ -720,7 +721,7 @@ function LightTable() {
             </p>
           </div>
           <p className="mt-3 flex justify-between text-sm text-muted tabular-nums">
-            <span>ORIEL / {work.frame}</span>
+            <span>CHHAYA / {work.frame}</span>
             <span>{work.title}</span>
           </p>
         </div>
@@ -739,11 +740,11 @@ function House() {
             A printworks with the lights still warm.
           </h2>
           <p className="mt-5 text-lg text-ivory/90">
-            Oriel is a former printworks off St John Street, Clerkenwell. The north windows work until
+            Chhaya is a former printworks off Ropewalk Lane, Kala Ghoda. The north windows work until
             mid-afternoon. After that we switch to tungsten, and the room gets warmer than the street.
           </p>
           <p className="mt-4 text-muted">
-            Ida Voss opened the studio in 2009. Matteo Keene joined in 2016 and mostly photographs
+            Ananya Deshmukh opened the studio in 2009. Kabir Menon joined in 2016 and mostly photographs
             objects and rooms. Between them: two cameras, a long table, and a rule about not rushing
             the light.
           </p>
@@ -828,7 +829,7 @@ function Book({
       return;
     }
     const nextReceipt: Receipt = {
-      ref: `OR-${Math.floor(1000 + Math.random() * 9000)}`,
+      ref: `CH-${Math.floor(1000 + Math.random() * 9000)}`,
       ...parsed.data,
     };
     localStorage.setItem(STORAGE_KEY, JSON.stringify(nextReceipt));
@@ -847,12 +848,12 @@ function Book({
             Saturdays, from the studio.
           </p>
           <p className="mt-6 text-sm text-muted">
-            Clerkenwell, London
+            Kala Ghoda, Mumbai
             <br />
-            Tue–Sat, 10:00–18:00
+            Tue–Sat, 10 am–6 pm
             <br />
-            <a className="text-ivory underline decoration-line underline-offset-4" href="mailto:bookings@oriel.studio">
-              bookings@oriel.studio
+            <a className="text-ivory underline decoration-line underline-offset-4" href="mailto:bookings@chhaya.studio">
+              bookings@chhaya.studio
             </a>
           </p>
         </div>
@@ -1017,8 +1018,8 @@ export function StudioPage() {
 
   useEffect(() => {
     const format = () =>
-      new Intl.DateTimeFormat("en-GB", {
-        timeZone: "Europe/London",
+      new Intl.DateTimeFormat("en-IN", {
+        timeZone: "Asia/Kolkata",
         hour: "2-digit",
         minute: "2-digit",
         hourCycle: "h23",
@@ -1066,7 +1067,8 @@ export function StudioPage() {
   ] as const;
 
   return (
-    <div className="relative">
+    <div className="relative pb-24">
+      <SampleBar current="Chhaya" />
       <a className="skip" href="#work">
         Skip to the book
       </a>
@@ -1083,7 +1085,7 @@ export function StudioPage() {
         <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 md:px-10">
           <a href="#top" className="flex items-center gap-2 text-ivory">
             <Mark className="size-8 text-brass" />
-            <span className="font-display text-2xl tracking-tight">Oriel</span>
+            <span className="font-display text-2xl tracking-tight">Chhaya</span>
           </a>
           <nav className="hidden items-center gap-1 lg:flex" aria-label="Studio">
             {links.map(([id, label]) => (
@@ -1145,9 +1147,9 @@ export function StudioPage() {
           <div className="hero-veil" aria-hidden="true" />
           <div className="mx-auto grid w-full max-w-6xl items-end gap-8 md:grid-cols-12 md:items-center">
             <div className="hero-copy md:col-span-7">
-              <p className="eyebrow rise">Studio · Est. 2009 · Clerkenwell</p>
-              <h1 className="mt-4 font-display text-mega text-ivory italic" aria-label="Oriel">
-                <SplitTitle text="Oriel" />
+              <p className="eyebrow rise">Studio · Est. 2009 · Kala Ghoda</p>
+              <h1 className="mt-4 font-display text-mega text-ivory italic" aria-label="Chhaya">
+                <SplitTitle text="Chhaya" />
               </h1>
               <div className="rule-draw mt-5 h-px w-24 bg-brass" />
               <p className="rise d2 mt-5 max-w-md text-lg text-ivory">
@@ -1163,7 +1165,7 @@ export function StudioPage() {
                 </a>
               </div>
               <p className="rise d4 mt-8 text-sm tracking-brand text-muted uppercase tabular-nums">
-                London {clock ?? "——:——"} · Roll {String(frames).padStart(2, "0")}
+                Mumbai {clock ?? "——:——"} · Roll {String(frames).padStart(2, "0")}
               </p>
               <p className="mt-2 text-sm text-muted">
                 Now printing
@@ -1186,7 +1188,7 @@ export function StudioPage() {
                     />
                   </div>
                   <figcaption className="flex justify-between px-1 pt-2 text-xs tracking-brand text-muted uppercase tabular-nums">
-                    <span>Oriel / 00</span>
+                    <span>Chhaya / 00</span>
                     <span>House grade</span>
                   </figcaption>
                 </figure>
@@ -1249,9 +1251,9 @@ export function StudioPage() {
       <footer className="border-t border-line px-5 py-12 md:px-10">
         <div className="mx-auto flex max-w-6xl flex-col gap-6 md:flex-row md:items-end md:justify-between">
           <div>
-            <p className="font-display text-poster text-ivory italic">Oriel</p>
+            <p className="font-display text-poster text-ivory italic">Chhaya</p>
             <p className="mt-2 text-sm text-muted">
-              Cinematic photography. Clerkenwell.
+              Cinematic photography. Kala Ghoda, Mumbai.
               <br />
               Frames on this page are reference studies, shown with thanks to their makers.
             </p>

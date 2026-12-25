@@ -57,7 +57,7 @@ export const works: Work[] = [
   {
     id: "after",
     title: "After the light",
-    client: "Mara & Ellis",
+    client: "Meera & Arjun",
     year: "2024",
     category: "Ceremony",
     src: "/photos/vows.jpg",
@@ -71,7 +71,7 @@ export const works: Work[] = [
   {
     id: "crimson",
     title: "Crimson",
-    client: "Atelier Solène",
+    client: "House of Meher",
     year: "2025",
     category: "Editorial",
     src: "/photos/red.jpg",
@@ -85,7 +85,7 @@ export const works: Work[] = [
   {
     id: "chain",
     title: "Chain, Tuesday",
-    client: "Vesper & Co.",
+    client: "Sona Jewels",
     year: "2025",
     category: "Still",
     src: "/photos/chain.jpg",
@@ -113,7 +113,7 @@ export const works: Work[] = [
   {
     id: "leaving",
     title: "Leaving",
-    client: "North Sea Records",
+    client: "Konkan Records",
     year: "2023",
     category: "Editorial",
     src: "/photos/away.jpg",
@@ -127,7 +127,7 @@ export const works: Work[] = [
   {
     id: "linen",
     title: "Linen room",
-    client: "The Marble Hotel",
+    client: "The Courtyard, Udaipur",
     year: "2024",
     category: "Space",
     src: "/photos/room.jpg",
@@ -145,7 +145,7 @@ export const sittings = [
     id: "portrait",
     index: "01",
     name: "Portrait",
-    price: "£680",
+    price: "₹18,000",
     time: "1 hour",
     detail: "One light, a contact sheet the same week. For people, not catalogues of expressions.",
   },
@@ -153,7 +153,7 @@ export const sittings = [
     id: "editorial",
     index: "02",
     name: "Editorial",
-    price: "£1,900",
+    price: "₹55,000",
     time: "Half day",
     detail: "Lookbooks and campaigns. We bring the kit. You bring a point of view.",
   },
@@ -161,7 +161,7 @@ export const sittings = [
     id: "still",
     index: "03",
     name: "Still",
-    price: "£940",
+    price: "₹28,000",
     time: "Half day",
     detail: "Objects, bottles, jewellery, food. Lit until they feel inevitable.",
   },
@@ -169,7 +169,7 @@ export const sittings = [
     id: "ceremony",
     index: "04",
     name: "Ceremony",
-    price: "£2,600",
+    price: "₹85,000",
     time: "Full day",
     detail: "Two photographers. No lineup on the stairs. We stay for the in-between.",
   },
@@ -177,7 +177,7 @@ export const sittings = [
     id: "space",
     index: "05",
     name: "Space",
-    price: "£1,150",
+    price: "₹32,000",
     time: "Half day",
     detail: "Interiors and architecture. Available light first. Strobe only if the room asks.",
   },
@@ -195,15 +195,15 @@ export const steps = [
 export const notes = [
   {
     quote: "They waited twenty minutes for a cloud. That is the picture we printed.",
-    by: "The Marble Hotel",
+    by: "The Courtyard, Udaipur",
   },
   {
     quote: "The bottle finally looks like it smells.",
-    by: "Vesper & Co.",
+    by: "Sona Jewels",
   },
   {
     quote: "No one was asked to smile. Everyone did.",
-    by: "North Sea Records",
+    by: "Konkan Records",
   },
 ];
 
