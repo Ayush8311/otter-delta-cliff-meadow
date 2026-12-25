@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Oriel — cinematic photo studio",
+      "hasCanvas": false,
+      "bodyTextLen": 4109,
+      "bodyTextHash": "df22644d75e9d5f890816f9fa5658ad44fd403b1ba79b452bd134de80474bd67",
+      "bodyTextPrefix": "Skip to the book Oriel ROLL WORK SITTINGS GRADE BOOK STUDIO · ES",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Oriel — cinematic photo studio",
+      "hasCanvas": false,
+      "bodyTextLen": 4084,
+      "bodyTextHash": "078ad5a79435be542579b9b3ac6806a28c78881a5fcdf6d4a45c5e1ac211edad",
+      "bodyTextPrefix": "Skip to the book Oriel MENU STUDIO · EST. 2009 · CLERKENWELL Ori",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
