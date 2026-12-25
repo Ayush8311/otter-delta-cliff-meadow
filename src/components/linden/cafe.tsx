@@ -1,6 +1,7 @@
 import { useEffect, useState, type FormEvent } from "react";
 import { z } from "zod";
 import { SampleBar } from "@/components/folio/switcher";
+import { publicAsset } from "@/lib/public-asset";
 
 const groups = ["All", "Coffee", "Kitchen", "Tea"] as const;
 type Group = (typeof groups)[number];
@@ -127,7 +128,7 @@ export function CafePage() {
           </div>
           <figure className="md:col-span-6">
             <img
-              src="/photos/linden-room.jpg"
+              src={publicAsset("photos/linden-room.jpg")}
               alt="A pale oak cafe table with one ceramic cup of coffee and a linen curtain in soft daylight."
               width={1728}
               height={1152}
@@ -160,7 +161,7 @@ export function CafePage() {
                 ))}
               </div>
               <img
-                src="/photos/linden-cup.jpg"
+                src={publicAsset("photos/linden-cup.jpg")}
                 alt="An espresso cup and a croissant on a pale stone counter, seen from above."
                 width={1408}
                 height={1408}

@@ -1,5 +1,6 @@
 import { useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type FormEvent } from "react";
 import { SampleBar } from "@/components/folio/switcher";
+import { publicAsset } from "@/lib/public-asset";
 import { ArrowUpRight, ChevronLeft, ChevronRight, X } from "lucide-react";
 import { z } from "zod";
 import {
@@ -761,7 +762,7 @@ function House() {
         <figure className="bg-panel p-3">
           <div className="relative overflow-hidden">
             <img
-              src="/photos/hands.jpg"
+              src={publicAsset("photos/hands.jpg")}
               alt="A photographer's hands holding a black camera, photographed from above in warm light."
               width={1400}
               height={933}
@@ -1142,7 +1143,7 @@ export function StudioPage() {
           }}
         >
           <div className="hero-bg hero-shift" aria-hidden="true">
-            <img src="/photos/room.jpg" alt="" width={1400} height={738} className="ken" />
+            <img src={publicAsset("photos/room.jpg")} alt="" width={1400} height={738} className="ken" />
           </div>
           <div className="hero-veil" aria-hidden="true" />
           <div className="mx-auto grid w-full max-w-6xl items-end gap-8 md:grid-cols-12 md:items-center">
@@ -1179,7 +1180,7 @@ export function StudioPage() {
                 <figure className="bg-panel p-2 md:p-3">
                   <div className="iris relative overflow-hidden">
                     <img
-                      src="/photos/studio.jpg"
+                      src={publicAsset("photos/studio.jpg")}
                       alt="A working photography studio: a large octabox over a black backdrop, with a sitter in a pale coat."
                       width={1400}
                       height={1120}
@@ -1195,7 +1196,7 @@ export function StudioPage() {
                 <div className="float-a pointer-events-none absolute -bottom-8 -left-10 hidden w-28 lg:block">
                   <div className="float-bob border border-line bg-panel p-1">
                     <img
-                      src="/photos/wool.jpg"
+                      src={publicAsset("photos/wool.jpg")}
                       alt=""
                       width={1200}
                       height={1800}
@@ -1206,7 +1207,7 @@ export function StudioPage() {
                 <div className="float-b pointer-events-none absolute -top-10 -right-8 hidden w-24 lg:block">
                   <div className="float-bob-late border border-line bg-panel p-1">
                     <img
-                      src="/photos/red.jpg"
+                      src={publicAsset("photos/red.jpg")}
                       alt=""
                       width={1400}
                       height={2100}

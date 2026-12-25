@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { SampleBar } from "@/components/folio/switcher";
+import { publicAsset } from "@/lib/public-asset";
 
 const kinds = ["All", "Books", "Pens", "Paper", "Tape"] as const;
 type Kind = (typeof kinds)[number];
@@ -136,7 +137,7 @@ export function ShopPage() {
           </div>
           <div className="grid grid-cols-2 gap-3 md:col-span-5">
             <img
-              src="/photos/dayglow-stack.jpg"
+              src={publicAsset("photos/dayglow-stack.jpg")}
               alt="A stack of blank notebooks in blue, red, yellow, and green."
               width={1408}
               height={1408}
@@ -193,7 +194,7 @@ export function ShopPage() {
               </ul>
               <figure className="mt-6 border-2 border-shop-ink">
                 <img
-                  src="/photos/dayglow-desk.jpg"
+                  src={publicAsset("photos/dayglow-desk.jpg")}
                   alt="A flat lay of a blue notebook, a red pen, a yellow pencil, and green tape."
                   width={1600}
                   height={1200}
